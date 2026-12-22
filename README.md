@@ -11,6 +11,8 @@ The files `sales_train_evaluation.csv` and `calendar.csv` are not included in th
 2. Download the data.
 3. Place both files in the `data/` folder.
 
+**[View the full notebook with results on nbviewer](https://nbviewer.org/github/jaureskangahSCOM/previsions-m5/blob/main/notebooks/analyse_m5.ipynb)**
+
 ## Contents
 
 - `notebooks/analyse_m5.ipynb`: full analysis, with explanations.
